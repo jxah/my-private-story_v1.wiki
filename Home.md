@@ -1,4 +1,4 @@
-Welcome to the my-private-story wiki!
+### the my-private-story wiki.
 
 
 
@@ -13,12 +13,3 @@ esp  |edit |write
 
 
 [my repo](https://github.com/jxah/my-private-story)
-
-
-
-
-
-
-
-
-short page
