@@ -7,7 +7,7 @@
 | PM         |     MEET   |       |        |           |        | PIZZA X | MEET X |
 
 
-- [ ] Domingo - AM
+- [X] Domingo - AM
 - [ ] Domingo - PM
 - [ ] Lunes - AM
 - [ ] Sábado - AM
