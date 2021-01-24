@@ -1,7 +1,7 @@
 * Dev Team Calendar
 
-| Time       | Domingo | Lunes | Martes | Miércoles | Jueves | Viernes | Sábado |
-|------------|---------|-------|--------|-----------|--------|---------|--------|
-| Early AM   |  CAFE   |       |        |           |        |         |   x    |
-| AM         |  MEET x |       |        |           |        |         |        |
-| PM         |         |       |        |           |        | PIZZA   |  x |
+| Time       | Domingo   | Lunes | Martes | Miércoles | Jueves | Viernes | Sábado |
+|------------|-----------|-------|--------|-----------|--------|---------|--------|
+| Early AM   |CAFE MEET x|       |        |           |        |         | MEET x |
+| AM         |           |       |        |           |        |         |        |
+| PM         |     MEET X|       |        |           |        | PIZZA   | MEET x |
