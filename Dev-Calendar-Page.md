@@ -12,4 +12,4 @@
 - [ ] Lunes - AM
 - [ ] Sábado - AM
 - [ ] Sábado - PM
-- :100: tries
+- [ ] Viernes-PM
