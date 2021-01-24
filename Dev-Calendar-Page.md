@@ -4,7 +4,7 @@
 |------------|------------|-------|--------|-----------|--------|---------|--------|
 | Early AM   |CAFE,MEET Xx|       |        |           |        |         | MEET x |
 | AM         |            | MEET X|        |           |        |         |        |
-| PM         |     MEET   |       |        |           |        | PIZZA   | MEET X |
+| PM         |     MEET   |       |        |           |        | PIZZA X | MEET X |
 
 
 - [ ] Domingo - AM
