@@ -8,3 +8,7 @@
 
 
 - [ ] Domingo - AM
+- [ ] Domingo - PM
+- [ ] Lunes - AM
+- [ ] Sábado - AM
+- [ ] Sábado - PM
