@@ -5,3 +5,6 @@
 | Early AM   |CAFE,MEET Xx|       |        |           |        |         | MEET x |
 | AM         |            |       |        |           |        |         |        |
 | PM         |     MEET   |MEET X |        |           |        | PIZZA   | MEET X |
+
+
+- [ ] Domingo:1
