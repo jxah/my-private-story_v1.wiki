@@ -5,10 +5,11 @@
 | Early AM   |CAFE,MEET Xx|       |        |           |        |         | MEET x |
 | AM         |            | MEET X|        |           |        |         |        |
 | PM         |     MEET   |       |        |           |        | PIZZA X | MEET X |
+|------------|------------|-------|--------|-----------|--------|---------|--------|
+> don't forget any zoom
 
-
-- [X] Domingo - AM
-- [ ] Domingo - PM
+- [ ] Domingo - AM
+- [x] Domingo - PM
 - [ ] Lunes - AM
 - [ ] Sábado - AM
 - [ ] Sábado - PM
